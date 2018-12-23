@@ -1,4 +1,4 @@
-Hello and Welcome to the Set up of Red round sign detector
+Gerogia Tech Internship Assignment 
 ***
 # Setup
 
