@@ -10,7 +10,7 @@ Gerogia Tech Internship Assignment
  * `git clone https://github.com/siddu1998/Travel-Assistance`
 
 * To set up anaconda environment use the environment.yml (recommended) 
-  * `conda env create -f environment.yaml`
+  * `conda env create -f environment.yml`
   *  The most important packages include tensorflow, Pillow, Matplotlib, Jupyter (in case you don't use the env clone)
 
 * Navigate to the submission/research/object_detection within the repository
