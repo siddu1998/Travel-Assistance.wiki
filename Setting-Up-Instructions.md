@@ -5,12 +5,13 @@ Gerogia Tech Internship Assignment
 ## Setting up anaconda
 
 * Download anaconda based on your operating system at [Anaconda](https://www.anaconda.com/download/)
+* Open the anaconda prompt
 * Clone the current repository
  * `git clone https://github.com/siddu1998/Travel-Assistance`
 
 * To set up anaconda environment use the environment.yml (recommended) 
   * `conda env create -f environment.yaml`
-  *  The most important packages include tensorflow, Pillow, Matplotlib, Jupyter (incase you dont use the env clone)
+  *  The most important packages include tensorflow, Pillow, Matplotlib, Jupyter (in case you don't use the env clone)
 
 * Navigate to the submission/research/object_detection within the repository
 
