@@ -18,3 +18,4 @@ Gerogia Tech Internship Assignment
 * run the Jupyter notebook and open the `red_round_object_detection.ipynb`
 
 * feel free to change images and test
+* If you want to test on video stream please do check it out by running using_opencv.py
